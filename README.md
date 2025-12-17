@@ -1,0 +1,2 @@
+# SDUChat
+University AI Helper
